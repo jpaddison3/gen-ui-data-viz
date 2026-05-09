@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+.next
+out
+dist
+coverage
+tsconfig.tsbuildinfo
+.playwright-mcp
+.env*
+!.env.example
+data/memories/*
+!data/memories/.gitkeep
